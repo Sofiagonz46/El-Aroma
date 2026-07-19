@@ -1,0 +1,55 @@
+header{
+    background-color: rgb(112, 83, 44);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+body{
+    margin: 0;
+    background-color: rgb(235, 224, 210);
+    font-family: Arial, sans-serif;
+}
+
+main{
+    width: 98%;
+    margin: auto;
+}
+
+section{
+    background-color: rgb(245, 239, 231);
+    border: 1px solid rgb(190, 190, 190);
+    margin: 15px 10px;
+    padding: 20px;
+}
+
+table{
+    border: 2px dashed rgb(112, 83, 44);
+}
+
+.price{
+    color: rgb(62, 173, 34);
+}
+
+img{
+    display: block;
+    margin: 20px auto;
+}
+
+footer{
+    background-color: rgb(112, 83, 44);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
